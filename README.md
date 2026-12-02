@@ -48,6 +48,12 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 **Step 3** — then open the right sidebar → guide → **Controlled browser**.
 
+If **Controlled browser** is not there, check these in order:
+
+- **The sidebar is showing another page** — click `+` in the tab strip to open the guide, then pick Controlled browser.
+- **The page has not picked up the plugin yet** — reload the page (`Cmd+R`); if the window ignores it, restart DSH.
+- **The plugin is not enabled** — open **Plugins** and make sure `dsh-browser-panel` is switched on.
+
 ## Requirements
 
 - **DSH Desktop**: the browser is embedded natively, so scrolling and text rendering match Chrome (recommended).
