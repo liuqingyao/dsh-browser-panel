@@ -280,11 +280,11 @@ class BrowserRuntime {
         }
         res.writeHead(200, { 'content-type': 'application/json' })
         res.end(JSON.stringify({
-          hasPanel: tableIds.includes('@local/dsh-browser-panel'),
+          hasPanel: tableIds.includes('dsh-browser-panel'),
           servedRev: registry?.composed?.rev,
           graphRev: (() => { try { return registry.compose().rev } catch { return null } })(),
           composeError,
-          graphHasPanel: graphIds.includes('@local/dsh-browser-panel'),
+          graphHasPanel: graphIds.includes('dsh-browser-panel'),
           graphHasSidebarRight: graphIds.includes('@deepseek-ai/dsh-client-ui-sidebar-right'),
           graphCount: graphIds.length,
           beacons: this.#beacons,
