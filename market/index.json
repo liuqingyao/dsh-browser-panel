@@ -46,7 +46,7 @@
         "zh": "右侧栏里的真实 Chromium 面板：Desktop 原生嵌入 webview，Web 回退为流式画面；agent 可通过 browser_* 工具驱动同一页面。",
         "en": "A real Chromium panel in the right sidebar: native webview on Desktop, streamed fallback on Web; the agent drives the same page through browser_* tools."
       },
-      "icon": "icon.svg",
+      "icon": "https://raw.githubusercontent.com/liuqingyao/dsh-browser-panel/main/icon.svg",
       "author": "Yao",
       "homepage": "https://github.com/liuqingyao/dsh-browser-panel",
       "repository": {
