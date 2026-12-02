@@ -38,7 +38,11 @@ You see every step: which page it opened, where it clicked, what it read.
 
 ## Install
 
-Use **Plugins → Add plugin** and pick this package directory, or list it in a plugin market index and install it from Discover.
+```bash
+git clone https://github.com/liuqingyao/dsh-browser-panel.git
+```
+
+Then use **Plugins → Add plugin** and pick the cloned directory.
 
 Reload the page once after installing, then open the right sidebar → guide → **Controlled browser**.
 

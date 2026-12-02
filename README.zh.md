@@ -38,7 +38,11 @@
 
 ## 安装
 
-**插件 → 添加插件**，选择这个包的目录；或者把它配置到插件市场索引里，在 Discover 中安装。
+```bash
+git clone https://github.com/liuqingyao/dsh-browser-panel.git
+```
+
+然后在 **插件 → 添加插件** 里选择克隆下来的目录。
 
 安装后刷新一次页面，然后打开右侧栏 → 指南 → **受控浏览器**。
 
