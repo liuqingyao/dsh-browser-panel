@@ -1,0 +1,56 @@
+{
+  "name": "dsh-browser-panel",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A controlled Chromium panel in the right sidebar: native rendering on Desktop, streamed fallback on Web, driven by agent tools.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "browser",
+    "agent",
+    "electron",
+    "sidebar"
+  ],
+  "license": "MIT",
+  "author": "Yao (https://github.com/liuqingyao)",
+  "homepage": "https://github.com/liuqingyao/dsh-browser-panel#readme",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuqingyao/dsh-browser-panel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liuqingyao/dsh-browser-panel/issues"
+  }
+}

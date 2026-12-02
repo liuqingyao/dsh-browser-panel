@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Controlled browser",
+    "description": "A live Chromium view in the right Sidebar that both you and the agent can drive. The agent opens pages, clicks, types, scrolls, reads page text and runs scripts through browser_* tools; you can click and type in the panel yourself. One shared headless browser per Host, started on first use.",
+    "detail": "docs/DETAIL.md"
+  }
+}

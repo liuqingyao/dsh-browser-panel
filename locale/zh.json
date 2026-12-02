@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "受控浏览器",
+    "description": "右侧栏里的实时 Chromium 画面，你和 agent 都能操作。agent 通过 browser_* 工具打开页面、点击、输入、滚动、读取正文和执行脚本；你也可以直接在面板里点击和打字。每个 Host 共享一个无头浏览器，首次使用时启动。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "Yao 的 DSH 插件",
+    "en": "Yao's DSH plugins"
+  },
+  "description": {
+    "zh": "自建插件索引：受控浏览器等多个 DSH 扩展。",
+    "en": "Self-hosted DSH plugin index: the controlled browser and other extensions."
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "zh": "工具",
+          "en": "Tools"
+        }
+      }
+    },
+    "labels": {
+      "desktop": {
+        "title": {
+          "zh": "桌面增强",
+          "en": "Desktop"
+        }
+      }
+    },
+    "sortKeys": {
+      "popularity": {
+        "title": {
+          "zh": "热度",
+          "en": "Popularity"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-browser-panel",
+      "title": {
+        "zh": "受控浏览器",
+        "en": "Controlled browser"
+      },
+      "description": {
+        "zh": "右侧栏里的真实 Chromium 面板：Desktop 原生嵌入 webview，Web 回退为流式画面；agent 可通过 browser_* 工具驱动同一页面。",
+        "en": "A real Chromium panel in the right sidebar: native webview on Desktop, streamed fallback on Web; the agent drives the same page through browser_* tools."
+      },
+      "icon": "icon.svg",
+      "author": "Yao",
+      "homepage": "https://github.com/liuqingyao/dsh-browser-panel",
+      "repository": {
+        "url": "https://github.com/liuqingyao/dsh-browser-panel"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "browser",
+          "agent",
+          "electron",
+          "sidebar",
+          "chromium"
+        ],
+        "labels": [
+          "desktop"
+        ],
+        "sortKeys": {
+          "popularity": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796219460,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
