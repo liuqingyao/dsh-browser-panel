@@ -71,9 +71,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796219460,
+          "publishTimestamp": 1796220314,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/liuqingyao/dsh-browser-panel.git",
+            "commit": "573a232dcea418679082d37c3b977f8a8aec7381"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
