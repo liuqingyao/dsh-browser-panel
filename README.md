@@ -46,7 +46,11 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 **Step 2** — open **Plugins → Add plugin** in DSH, paste the address, and confirm.
 
+<img src="docs/images/install-1-add-plugin.png" width="720" alt="Pasting the GitHub address into the Add plugin dialog, then confirming">
+
 **Step 3** — then open the right sidebar → guide → **Controlled browser**.
+
+<img src="docs/images/install-2-guide.png" width="420" alt="The Controlled browser entry in the sidebar guide">
 
 If **Controlled browser** is not there, check these in order:
 

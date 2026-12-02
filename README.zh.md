@@ -46,7 +46,11 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 **第 2 步**：打开 DSH 的 **插件 → 添加插件**，把地址粘贴进去，确认安装。
 
+<img src="docs/images/install-1-add-plugin.png" width="720" alt="在「添加插件」对话框里粘贴 GitHub 地址，然后点安装">
+
 **第 3 步**：然后打开右侧栏 → 指南 → **受控浏览器**。
+
+<img src="docs/images/install-2-guide.png" width="420" alt="指南里的「受控浏览器」入口">
 
 看不到「受控浏览器」时，按这个顺序排查：
 
