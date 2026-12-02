@@ -46,9 +46,7 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 **Step 2** — open **Plugins → Add plugin** in DSH, paste the address, and confirm.
 
-**Step 3** — open the right sidebar → guide → **Controlled browser**.
-
-> If the panel does not appear, reload the page once; DSH usually reloads client plugins by itself.
+**Step 3** — then open the right sidebar → guide → **Controlled browser**.
 
 ## Requirements
 
