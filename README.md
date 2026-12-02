@@ -52,15 +52,15 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 <img src="docs/images/install-2-guide.png" width="420" alt="The Controlled browser entry in the sidebar guide">
 
+> If Controlled browser is not there, check these in order:
+>
+> - The sidebar is showing another page: click `+` in the tab strip to open the guide, then pick Controlled browser.
+> - The page has not picked up the plugin yet: reload the page (`Cmd+R`); if the window ignores it, restart DSH.
+> - The plugin is not enabled: open Plugins and make sure `dsh-browser-panel` is switched on.
+
 **Step 4** — say what you want to search in the chat box; the AI drives the browser on the right and hands you the result.
 
 <img src="docs/images/install-4-search.png" width="720" alt="A search request in the chat, with the right-side browser showing the results">
-
-If **Controlled browser** is not there, check these in order:
-
-- **The sidebar is showing another page** — click `+` in the tab strip to open the guide, then pick Controlled browser.
-- **The page has not picked up the plugin yet** — reload the page (`Cmd+R`); if the window ignores it, restart DSH.
-- **The plugin is not enabled** — open **Plugins** and make sure `dsh-browser-panel` is switched on.
 
 ## Requirements
 
