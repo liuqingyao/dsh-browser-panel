@@ -52,6 +52,10 @@ https://github.com/liuqingyao/dsh-browser-panel.git
 
 <img src="docs/images/install-2-guide.png" width="420" alt="指南里的「受控浏览器」入口">
 
+**第 4 步**：在聊天框里直接说要搜什么，AI 会在右侧浏览器里操作，把结果整理给你。
+
+<img src="docs/images/install-4-search.png" width="720" alt="左侧聊天框发出搜索请求，右侧浏览器同步显示搜索结果">
+
 看不到「受控浏览器」时，按这个顺序排查：
 
 - **右侧栏停在别的页面**：点标签条上的 `+` 打开指南，再点「受控浏览器」。
