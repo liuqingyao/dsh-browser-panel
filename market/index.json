@@ -43,8 +43,8 @@
         "en": "Controlled browser"
       },
       "description": {
-        "zh": "右侧栏里的真实 Chromium 面板：Desktop 原生嵌入 webview，Web 回退为流式画面；agent 可通过 browser_* 工具驱动同一页面。",
-        "en": "A real Chromium panel in the right sidebar: native webview on Desktop, streamed fallback on Web; the agent drives the same page through browser_* tools."
+        "zh": "让 AI 在聊天框里自己上网：打开网页、点击、搜索、读内容，并把结果整理给你。右侧栏实时显示它正在看的页面。",
+        "en": "Let the AI browse from the chat box: open pages, click, search, read, and hand you the result. The right sidebar shows the page live."
       },
       "icon": "https://raw.githubusercontent.com/liuqingyao/dsh-browser-panel/main/icon.svg",
       "author": "Yao",
