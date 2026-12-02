@@ -38,13 +38,17 @@ You see every step: which page it opened, where it clicked, what it read.
 
 ## Install
 
-```bash
-git clone https://github.com/liuqingyao/dsh-browser-panel.git
+**Step 1** — copy this address:
+
+```
+https://github.com/liuqingyao/dsh-browser-panel.git
 ```
 
-Then use **Plugins → Add plugin** and pick the cloned directory.
+**Step 2** — open **Plugins → Add plugin** in DSH, paste the address, and confirm.
 
-Reload the page once after installing, then open the right sidebar → guide → **Controlled browser**.
+**Step 3** — open the right sidebar → guide → **Controlled browser**.
+
+> If the panel does not appear, reload the page once; DSH usually reloads client plugins by itself.
 
 ## Requirements
 
