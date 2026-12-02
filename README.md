@@ -1,5 +1,7 @@
 # dsh-browser-panel
 
+English | [中文](README.zh.md)
+
 A controlled Chromium panel for the DeepSeek Harness right sidebar. The agent
 drives it with `browser_*` tools; you watch and interact with the same page.
 
