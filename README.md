@@ -2,80 +2,56 @@
 
 English | [中文](README.zh.md)
 
-A controlled Chromium panel for the DeepSeek Harness right sidebar. The agent
-drives it with `browser_*` tools; you watch and interact with the same page.
+**Let the AI browse for you from the chat box: open pages, click, search, read, and hand you the result.**
 
-Repository: <https://github.com/liuqingyao/dsh-browser-panel>
+The right sidebar shows the page it is looking at in real time. You can take over at any moment.
 
-- **Desktop (Electron):** the panel takes a guest lease from the host and embeds a
-  real `<webview>`. Rendering, scrolling, fonts and video come from Chromium
-  directly, so it behaves like the built-in browser.
-- **Web (no Electron bridge):** falls back to a headless Chromium on the Host,
-  streaming frames at the panel's exact device resolution.
+## Typical use
 
-## Requirements
+> **You**: Search "AI Agent" on BOSS Zhipin and turn the tech requirements of the first five jobs into a list.
+>
+> **AI**: opens the site, searches, opens each posting, reads the JD, writes the list.
 
-- DSH Desktop for the native carrier. The Web carrier works through the streamed
-  fallback but needs a Chrome-family browser on the machine.
-- No runtime dependencies and no build step.
+> **You**: Open this link, tell me what the article says, and summarize it in 200 words.
+>
+> **AI**: reads the body, summarizes.
+
+You see every step: which page it opened, where it clicked, what it read.
+
+## How to use
+
+1. Open the right sidebar and pick **Controlled browser** from the guide.
+2. Tell the chat box what you want done.
+3. To drive it yourself, click around the panel — you and the AI share the same browser.
+
+## What it can do
+
+| Capability | Detail |
+| --- | --- |
+| Open a page | Give it a URL; it waits for the load. |
+| Read the page | Visible text, links or HTML, ready to analyze. |
+| Click | By visible text, CSS selector or coordinates. |
+| Type | Into search boxes and forms, with optional submit. |
+| Scroll and page | Scroll by offset, jump to top or bottom. |
+| Run scripts | Execute JavaScript in the page for tricky sites. |
+| Screenshot | Save the page as an image (streamed mode only). |
 
 ## Install
 
-Add the package directory from **Plugins → Add plugin** (a local directory
-install), or list the published version in a plugin market index and install it
-from Discover.
+Use **Plugins → Add plugin** and pick this package directory, or list it in a plugin market index and install it from Discover.
 
-After installing, reload the page once so the client module is composed into the
-module table, then open the right sidebar and pick **Controlled browser** from the
-guide.
+Reload the page once after installing, then open the right sidebar → guide → **Controlled browser**.
 
-## Tools
+## Requirements
 
-| Tool | What it does |
-| --- | --- |
-| `browser_open` | Open an HTTP(S) address and wait for the page to load. |
-| `browser_read` | Read the page as visible text, its links, or its HTML. |
-| `browser_click` | Click by CSS selector, by visible text, or by coordinates. |
-| `browser_type` | Type into the focused field or a selected field, optionally submitting. |
-| `browser_key` | Send one key press such as Enter, Tab, Escape or ArrowDown. |
-| `browser_scroll` | Scroll by an offset or jump to the top or bottom. |
-| `browser_history` | Go back, go forward, or reload. |
-| `browser_state` | Report the current address and title. |
-| `browser_eval` | Run a JavaScript expression in the page. |
-| `browser_screenshot` | Save the page as a PNG file (streamed view only). |
-
-## How it works
-
-A loopback HTTP bridge on `127.0.0.1` (ports 47821-47844) connects the Host tools
-to the panel:
-
-- the panel posts its state and opens an SSE stream;
-- a tool call becomes a `cmd` message on that stream;
-- the panel runs the command inside its own view and posts the result back.
-
-No page pixels cross the bridge in the native carrier.
+- **DSH Desktop**: the browser is embedded natively, so scrolling and text rendering match Chrome (recommended).
+- **DSH Web**: without the Electron bridge it falls back to streamed frames and needs a Chrome-family browser on the machine.
 
 ## Limitations
 
-- Popups, downloads and native dialogs follow the Desktop guest policy: they are
-  denied.
-- `browser_screenshot` cannot capture the native Electron view; the guest refuses
-  `capturePage`. Use `browser_read` or the streamed carrier instead.
-- The native carrier relies on the Desktop guest bridge (`window.dshDesktop.browser`).
-  It is not part of the documented plugin API, so a future DSH release may change
-  it; the plugin degrades to the streamed carrier when the bridge is absent.
-- One panel per Session; the tools drive the panel that is currently connected.
-- The streamed fallback keeps a headless Chromium in a temporary profile, so
-  cookies do not survive a restart.
-
-## Development
-
-```bash
-node --check index.js && node --check client.js
-```
-
-The host half is `index.js` (tools, bridge, CDP fallback) and the client half is
-`client.js` (sidebar tab, native view, streamed view). Neither is compiled.
+- Popups and downloads are blocked by the DSH guest policy.
+- Screenshots work only in the streamed (Web) mode.
+- One panel per Session; the tools drive the panel that is currently open.
 
 ## License
 
